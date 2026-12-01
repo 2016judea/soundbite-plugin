@@ -11,3 +11,5 @@ For episodes you have the right to clip: your own show, or a show that lets you 
 - Connector: `https://soundbite.heistclips.com/mcp` (no sign-in; 10 clips free).
 
 Docs: https://soundbite.heistclips.com/docs · Privacy: https://soundbite.heistclips.com/privacy · Support: https://soundbite.heistclips.com/support
+
+**What leaves your computer.** On YouTube, an episode's captions and the seconds you chose to cut are fetched on your own computer and uploaded only to Soundbite (soundbite.heistclips.com), to find moments and render the clip. Nothing else on your computer is read or sent.

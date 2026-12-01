@@ -1,12 +1,12 @@
 {
   "name": "soundbite",
   "owner": { "name": "Soundbite", "email": "aidan@brickandmortar.dev" },
-  "metadata": { "description": "Podcast clipping for Claude.", "version": "1.0.1" },
+  "metadata": { "description": "Podcast clipping for Claude.", "version": "1.0.2" },
   "plugins": [
     {
       "name": "soundbite",
       "description": "Find the moments worth posting in a podcast episode you have the right to clip and cut them into captioned 9:16 clips and audiograms.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": "./plugins/soundbite",
       "category": "productivity",
       "homepage": "https://soundbite.heistclips.com"
